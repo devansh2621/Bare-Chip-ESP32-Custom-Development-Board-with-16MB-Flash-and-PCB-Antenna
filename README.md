@@ -3,8 +3,8 @@ Custom 4-layer ESP32 bare-chip dev board (no module). Features dual buck power a
 
 > [!WARNING]
 > **Known issues in v2.0.** These files still contain three schematic mistakes. A fixed version (v2.1) is coming soon.
-> **All files in this repo (schematic, PCB layout, Gerber files, BOM and documentation) are still v2.0 and are yet to be updated to v2.1.**
-> **Please don't order these files as they are until v2.1 is uploaded.**
+> **Some files in this repo (Gerber files and documentation) are still v2.0 and are yet to be updated to v2.1.**
+> **Please don't order Gerber file as it is still V2.0.**
 
 ## ⚠️ Known Issues (v2.0)
 
